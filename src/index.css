@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Inter:wght@300;400;500;600;700&family=Tajawal:wght@300;400;500;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-arabic: "Tajawal", "Inter", sans-serif;
+  
+  --color-brand-cream: #FDFCF8;
+  --color-brand-charcoal: #1A1A1A;
+  --color-brand-gold: #A67C52;
+  --color-brand-brown: #8B5E3C;
+}
+
+/* Custom smooth scroll and scrollbar styling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Base style overrides to align with Editorial Minimalist Aesthetic */
+body {
+  font-family: var(--font-sans);
+  background-color: #FDFCF8; /* Editorial white cream background */
+  color: #1A1A1A; /* Classic deep contrast charcoal text */
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Selection highlight */
+::selection {
+  background-color: #ebdcc3;
+  color: #1a1a1a;
+}
+
+/* Custom transitions and crisp borders for Editorial Aesthetic */
+.editorial-border {
+  border-color: rgba(26, 26, 26, 0.1);
+}
+
+.editorial-card {
+  border: 1px solid rgba(26, 26, 26, 0.1);
+  background-color: #FDFCF8;
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.editorial-card:hover {
+  background-color: #F5F2ED; /* Subtle warm grey on hover */
+  border-color: rgba(26, 26, 26, 0.3);
+}
+
+/* Crisp buttons with zero border-radius to match editorial style */
+.editorial-btn {
+  border-radius: 0px !important;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+

@@ -1,0 +1,6 @@
+{
+  "name": "Najjar Furniture",
+  "description": "A luxury, modern, and minimalist landing page for 'Najjar' premium furniture and decor brand with Arabic and English bilingual support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
